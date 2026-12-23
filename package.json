@@ -1,0 +1,7 @@
+{
+  "name":"forma",
+  "private":true,
+  "type":"module",
+  "scripts":{"build":"node build.mjs","test":"node test.mjs","dev":"npm run build && wrangler dev --local --ip 127.0.0.1"},
+  "devDependencies":{"wrangler":"^4.0.0"}
+}
